@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(#a18484, #7e5757);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.app {
+  width: 95%;
+  max-width: 900px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+
+/* CARD */
+.player-card {
+  background: #181818;
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.player-card:hover {
+  transform: scale(1.05);
+  background: #222;
+}
+
+.player-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.player-card h3 {
+  font-size: 16px;
+}
+
+.player-card p {
+  font-size: 12px;
+  color: #b3b3b3;
+  margin-bottom: 12px;
+}
+
+/* PROGRESS */
+.progress-bar {
+  width: 100%;
+  height: 4px;
+  background: #333;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.progress {
+  height: 100%;
+  width: 40%;
+  background: #4b5033;
+}
+
+.w50 { width: 50%; }
+.w70 { width: 70%; }
+.w30 { width: 30%; }
+
